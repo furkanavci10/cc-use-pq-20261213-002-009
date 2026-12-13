@@ -1,0 +1,16 @@
+# Basin with two converters
+pool 32 24 8 6 1.5
+clock 0.005 400 100 0.000001
+wave 2 1 0.16 0.1
+wave 0 2 0.03 -0.04
+float Amber 3.2 1.4 2 3 0.6 0.5 0.5 0 0.000001 0 0
+float Reed 1.1 4.5 1 6 0.8 0.3 0.4 0 0.000001 0 0
+window late 200 400
+window early 0 200
+gauge Pier 0 0 3 0.006 0.01
+read Pier 200 2 0.09
+read Pier 0 1 0.19
+read Pier 200 1 1.9
+read Pier 100 1 0.17
+drop Pier 35 2
+read Pier 35 1 0.18
